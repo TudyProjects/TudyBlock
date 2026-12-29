@@ -1,0 +1,55 @@
+# TudyBlock Messages (English)
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>This command can only be used by players.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>You do not have permission to use this command.</gray>"
+
+  player-not-found:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>was not found.</gray>"
+
+  cannot-block-self:
+    type: ACTIONBAR
+    text: "<gray>You cannot block yourself.</gray>"
+
+  cannot-block-exempt:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>cannot be blocked.</gray>"
+
+  limit-reached:
+    type: ACTIONBAR
+    text: "<gray>You reached the maximum block limit (<white><max></white>).</gray>"
+
+  blocked-success:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>has been blocked. Chat, private messages, and TPA requests are hidden.</gray>"
+
+  unblocked-success:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>has been unblocked.</gray>"
+
+  not-blocked:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>is not blocked.</gray>"
+
+  pm-blocked:
+    type: ACTIONBAR
+    text: "<gray>You cannot send private messages to <white><target></white>.</gray>"
+
+  list-empty:
+    type: CHAT
+    text: "<gray>You have not blocked any players.</gray>"
+
+  list-header:
+    type: CHAT
+    text: "<gray>Blocked players (<aqua><count></aqua>):</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyBlock configuration and messages reloaded.</gray>"

@@ -1,0 +1,27 @@
+name: TudyBlock
+version: '${version}'
+main: com.tudysmp.tudyblock.TudyBlockPlugin
+api-version: '26.4.1'
+softdepend: [Essentials, EssentialsChat, TudyTpa]
+description: SQLite destekli oyuncu engelleme (/block, /engelle, /ignore, /sustur) eklentisi.
+authors:
+  - tudy314
+commands:
+  block:
+    description: Bir oyuncuyu engeller, engelini kaldırır veya engelli listesini gösterir.
+    aliases: [engelle, ignore, sustur]
+    usage: /block [<oyuncu> | liste]
+  unblock:
+    description: Engellenmiş bir oyuncunun engelini kaldırır.
+    aliases: [engelkaldir]
+    usage: /unblock <oyuncu>
+  tudyblock:
+    description: TudyBlock yönetim komutu.
+    usage: /tudyblock reload
+permissions:
+  tudyblock.admin:
+    description: TudyBlock reload yetkisi.
+    default: op
+  tudyblock.exempt:
+    description: Engellenmekten muafiyet yetkisi.
+    default: false

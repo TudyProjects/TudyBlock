@@ -1,0 +1,55 @@
+# TudyBlock Mesaj Yapılandırması
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>Bu komut sadece oyuncular tarafından kullanılabilir.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>Bu komutu kullanmak için yetkin yok.</gray>"
+
+  player-not-found:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>adlı oyuncu bulunamadı.</gray>"
+
+  cannot-block-self:
+    type: ACTIONBAR
+    text: "<gray>Kendini engelleyemezsin.</gray>"
+
+  cannot-block-exempt:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>engellenemez.</gray>"
+
+  limit-reached:
+    type: ACTIONBAR
+    text: "<gray>Maksimum engelleme limitine ulaştın (<white><max></white>).</gray>"
+
+  blocked-success:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>engellendi. Sohbet, özel mesaj ve TPA istekleri gizlendi.</gray>"
+
+  unblocked-success:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>engeli kaldırıldı.</gray>"
+
+  not-blocked:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>zaten engelli değil.</gray>"
+
+  pm-blocked:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>oyuncusuna özel mesaj gönderemezsin.</gray>"
+
+  list-empty:
+    type: CHAT
+    text: "<gray>Engellediğin herhangi bir oyuncu yok.</gray>"
+
+  list-header:
+    type: CHAT
+    text: "<gray>Engellenen oyuncular (<aqua><count></aqua>):</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyBlock yapılandırması ve mesajları yenilendi.</gray>"

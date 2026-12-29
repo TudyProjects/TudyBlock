@@ -1,0 +1,16 @@
+# TudyBlock Yapılandırması
+# Language: en (English) | tr (Türkçe)
+locale: en
+
+storage:
+  type: sqlite
+  file: "data/tudyblock.db"
+
+limits:
+  max-blocked: 100
+
+# Otomatik Güncelleme (GitHub Releases)
+auto-update: false
+update-checker:
+  enabled: true
+  github-repo: "TudyProjects/TudyBlock"
